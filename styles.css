@@ -1,0 +1,124 @@
+body {
+    font-family: Helvetica, Arial, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 32px;
+    min-height: 100vh;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.registrationForm {
+    background-color: #ffffff;
+    padding: 24px 32px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    max-width: 432px;
+    width: 100%;
+}
+
+h3 {
+    color: #1c1e21;
+    text-align: center;
+    margin: 0 0 20px;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+p {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 16px;
+}
+
+label {
+    color: #606770;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+input[type="text"],
+input[type="date"],
+input[type="number"],
+input[type="email"],
+input[type="password"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #dddfe2;
+    border-radius: 6px;
+    font-size: 14px;
+    background-color: #ffffff;
+    transition: border-color 0.2s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #1877f2;
+    box-shadow: 0 0 0 2px rgba(24, 119, 242, 0.2);
+}
+
+.radio-options {
+    display: flex;
+    gap: 16px;
+    margin-top: 8px;
+}
+
+.radio-options label {
+    font-size: 14px;
+    color: #1c1e21;
+}
+
+input[type="radio"] {
+    margin-right: 6px;
+}
+
+.error-message {
+    color: #f02849;
+    font-size: 13px;
+    text-align: center;
+    margin-top: 8px;
+}
+
+button[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background-color: #1877f2;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+button[type="submit"]:hover {
+    background-color: #166fe5;
+}
+
+@media (max-width: 650px) {
+    .registrationForm {
+        padding: 20px;
+    }
+
+    h3 {
+        font-size: 20px;
+    }
+
+    label {
+        font-size: 12px;
+    }
+
+    input,
+    select,
+    textarea {
+        font-size: 14px;
+    }
+}
